@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - KIRA CLINIC</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="shortcut icon" href="./kiraLogo.png" type="image/x-icon">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="./kiraLogo.png" alt="Kira Clinic Logo">
+    </div>
+    <div class="nav-links">
+      <nav>
+        <a href="index.HTML">Home</a>
+        <a href="service.HTML">Services</a>
+        <a href="contact.HTML">Contact</a>
+        <a href="BOOK_APPOINTMENT.HTML">Book Appointment</a>
+      </nav>
+    </div>
+  </header>
+
+  <h1 class="page-title">Contact Us</h1>
+
+  <section class="contact-container">
+
+    <!-- LEFT: contact info -->
+    <div class="contact-info">
+      <div class="info-item">
+        <img src="adr.png.png" alt="Address icon">
+        <p>Nyagatare, Rwanda</p>
+      </div>
+      <div class="info-item">
+        <img src="phone.png.png" alt="Phone icon">
+        <p>+250 785 463 247<br>+250 781 875 822</p>
+      </div>
+      <div class="info-item">
+        <img src="email.png.png" alt="Email icon">
+        <p>kiraclinic@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: map on top, form below -->
+    <div class="contact-right">
+      <iframe class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d819845.5867204263!2d29.663838031038477!3d-1.758403434493273!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dbf356844110cb%3A0x382954a68718967e!2sKIRA%20Clinic%20Ltd!5e0!3m2!1sen!2srw!4v1778501296922!5m2!1sen!2srw"
+        allowfullscreen="" loading="lazy" title="Kira Clinic location map">
+      </iframe>
+
+      <form class="contact-form">
+        <h1 style="color: blue;">Contact </h1>
+        <label for="contact-name"><strong>Name:</strong></label>
+        <input type="text" id="contact-name" placeholder="Enter your name">
+
+        <label for="contact-email"><strong>Email:</strong></label>
+        <input type="email" id="contact-email" placeholder="Enter your email">
+
+        <label for="contact-message"><strong>Message:</strong></label>
+        <textarea id="contact-message" placeholder="Enter your message..."></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>Providing Quality Healthcare in Nyagatare</p>
+  </footer>
+
+</body>
+
+</html>
